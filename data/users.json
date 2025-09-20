@@ -1,0 +1,16 @@
+{
+  "user1": {
+    "user_id": "user1",
+    "music_pref": "lofi",
+    "comfort_style": "gentle bf/gf voice",
+    "poster_style": "aesthetic",
+    "fav_quote": "Keep going!"
+  },
+  "string": {
+    "user_id": "string",
+    "music_pref": "string",
+    "comfort_style": "string",
+    "poster_style": "string",
+    "fav_quote": "Keep going, you are doing great!"
+  }
+}
